@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FoodAI | Smart Food Intelligence</title>
+
+    <!-- CSS CONNECTION -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header class="navbar">
+
+        <div class="logo">
+            🍃 Food<span>AI</span>
+        </div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#scanner">Food Scanner</a>
+            <a href="#features">Features</a>
+            <a href="#about">About</a>
+        </nav>
+
+        <a href="#scanner" class="nav-button">
+            Get Started ↗
+        </a>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <span class="eyebrow">
+                ✦ SMART FOOD INTELLIGENCE
+            </span>
+
+            <h1>
+                Know Your Food.<br>
+                <span>Love Your Health.</span>
+            </h1>
+
+            <p>
+                Discover what's on your plate with AI-powered food
+                recognition and detailed nutritional insights.
+            </p>
+
+            <a href="#scanner" class="primary-button">
+                Explore FoodAI →
+            </a>
+
+            <div class="hero-note">
+                ✦ Discover food. Understand nutrition. Eat better.
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FEATURES SECTION -->
+    <section class="intro" id="features">
+
+        <span class="eyebrow">
+            YOUR PERSONAL FOOD COMPANION
+        </span>
+
+        <h2>More than just food recognition.</h2>
+
+        <p>
+            Understand every ingredient and explore the nutrition
+            behind your meals.
+        </p>
+
+        <div class="feature-grid">
+
+            <div class="feature-card">
+
+                <div class="feature-icon">📸</div>
+
+                <h3>AI Food Recognition</h3>
+
+                <p>
+                    Identify food items from uploaded images using
+                    artificial intelligence.
+                </p>
+
+            </div>
+
+
+            <div class="feature-card">
+
+                <div class="feature-icon">🥗</div>
+
+                <h3>Nutrition Insights</h3>
+
+                <p>
+                    Explore calories, protein, carbohydrates,
+                    fats and other nutrients.
+                </p>
+
+            </div>
+
+
+            <div class="feature-card">
+
+                <div class="feature-icon">📊</div>
+
+                <h3>Health Dashboard</h3>
+
+                <p>
+                    Understand the nutritional value of the food
+                    you eat.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOD SCANNER SECTION -->
+    <section class="scanner" id="scanner">
+
+        <span class="eyebrow">
+            AI FOOD ANALYSER
+        </span>
+
+        <h2>What's on your plate?</h2>
+
+        <p>
+            Upload a food image and let FoodAI identify it.
+        </p>
+
+
+        <!-- UPLOAD BOX -->
+        <div class="upload-box">
+
+            <div class="upload-icon">📸</div>
+
+            <h3>Upload Your Food Image</h3>
+
+            <p>
+                Choose a clear JPG, PNG or WEBP image.
+            </p>
+
+            <label for="foodImage" class="upload-label">
+                Choose Food Image
+            </label>
+
+            <input
+                type="file"
+                id="foodImage"
+                accept="image/jpeg,image/png,image/webp"
+            >
+
+            <!-- IMAGE PREVIEW -->
+            <div id="preview-container">
+
+                <img
+                    id="imagePreview"
+                    alt="Selected food preview"
+                >
+
+            </div>
+
+            <!-- ANALYZE BUTTON -->
+            <button
+                class="primary-button"
+                id="analyzeBtn"
+                type="button"
+            >
+                Analyze Food →
+            </button>
+
+            <!-- AI RESULTS -->
+            <div id="results" aria-live="polite"></div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer id="about">
+
+        <div class="logo">
+            🍃 Food<span>AI</span>
+        </div>
+
+        <p>
+            Smart food recognition. Better nutritional awareness.
+        </p>
+
+        <small>
+            © 2026 FoodAI. All rights reserved.
+        </small>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT CONNECTION -->
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>
